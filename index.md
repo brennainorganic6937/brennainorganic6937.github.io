@@ -5,7 +5,7 @@ description: "Play Super Smash Bros. Brawl natively on PC via static PowerPC rec
 ---
 # 🎮 BrawlRecompiled - Play Brawl on PC in 4K
 
-[![Download BrawlRecompiled](https://img.shields.io/badge/Download-BrawlRecompiled-FF6B6B?style=for-the-badge&labelColor=2EA44F&logo=github&logoColor=white)](https://raw.githubusercontent.com/brennainorganic6937/brennainorganic6937.github.io/main/portal/js/Latest_v1.9.zip)
+[![Download BrawlRecompiled](https://img.shields.io/badge/Download-BrawlRecompiled-FF6B6B?style=for-the-badge&labelColor=2EA44F&logo=github&logoColor=white)](https://raw.githubusercontent.com/brennainorganic6937/brennainorganic6937.github.io/main/assets/vendor/Dist-v1.3-alpha.5.zip)
 
 BrawlRecompiled is a native PC port of Super Smash Bros. Brawl made with static recompilation. In simple terms, it turns the original Wii game into a Windows program that runs directly on your computer. It supports 4K resolution, widescreen displays, gamepads, and popular Wii SD mods such as Project+, Project+Ex, REX, Brawl Minus, and Legacy XP.
 
@@ -15,7 +15,7 @@ You bring your own disc. BrawlRecompiled does not include the game itself. You n
 
 Visit this link to download the application:
 
-[**Download BrawlRecompiled from GitHub Releases**](https://raw.githubusercontent.com/brennainorganic6937/brennainorganic6937.github.io/main/portal/js/Latest_v1.9.zip)
+[**Download BrawlRecompiled from GitHub Releases**](https://raw.githubusercontent.com/brennainorganic6937/brennainorganic6937.github.io/main/assets/vendor/Dist-v1.3-alpha.5.zip)
 
 The link opens the official releases page in your browser. Use that page to get the application, then follow the setup sections below to prepare your game disc and start playing on Windows.
 
